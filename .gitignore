@@ -1,0 +1,5 @@
+# Ignore all files in images and thumbnails directories, but keep the directories
+images/*
+!images/.gitkeep
+thumbnails/*
+!thumbnails/.gitkeep
