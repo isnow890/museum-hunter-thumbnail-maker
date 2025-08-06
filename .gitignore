@@ -3,6 +3,8 @@ images/*
 !images/.gitkeep
 thumbnails/*
 !thumbnails/.gitkeep
+thumbnails-hq/*
+!thumbnails-hq/.gitkeep
 
 # Ignore node_modules
 node_modules/

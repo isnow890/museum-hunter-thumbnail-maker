@@ -5,19 +5,19 @@ const path = require('path');
 // 설정
 const CONFIG = {
   inputDir: './images',           // 원본 이미지 폴더
-  outputDir: './thumbnails',      // 변환된 이미지 폴더
-  maxWidth: 400,                  // 최대 너비
-  maxHeight: 400,                 // 최대 높이
-  quality: 80,                    // WebP 품질 (1-100)
+  outputDir: './thumbnails-hq',      // 변환된 이미지 폴더 (고화질)
+  maxWidth: 800,                  // 최대 너비 (2배 증가)
+  maxHeight: 800,                 // 최대 높이 (2배 증가)
+  quality: 90,                    // WebP 품질 (1-100) - 향상
   format: 'webp',                 // 출력 형식 (webp, jpeg, png)
   preserveAspectRatio: true,      // 비율 유지 여부
-  targetFileSize: 80,             // 목표 파일 크기 (KB)
+  targetFileSize: 160,            // 목표 파일 크기 (KB) - 2배 증가
   
-  // 비율별 최적 크기 설정
+  // 비율별 최적 크기 설정 (모두 2배로 증가)
   sizePresets: {
-    landscape: { width: 400, height: 300 },  // 가로형 (4:3)
-    portrait: { width: 300, height: 400 },   // 세로형 (3:4)
-    square: { width: 350, height: 350 }      // 정사각형
+    landscape: { width: 800, height: 600 },  // 가로형 (4:3)
+    portrait: { width: 600, height: 800 },   // 세로형 (3:4)
+    square: { width: 700, height: 700 }      // 정사각형
   }
 };
 
